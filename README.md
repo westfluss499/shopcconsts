@@ -1,0 +1,2 @@
+# shopcconsts
+javaのプログラム
